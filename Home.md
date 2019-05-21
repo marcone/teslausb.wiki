@@ -4,7 +4,7 @@ If installation went well your rpi should boot up and flash the onboard LED, wit
 
 If this does not happen, something probably went wrong during setup. Before reporting an [issue](https://github.com/marcone/teslausb/issues), please check if any of the following addresses your problem:
 * Wait longer. Headless setup can take a bit of time to complete, since setup needs to download and update a number of packages. Depending on your internet connection, this can take 10 minutes or more. You should be able to ssh into the rpi shortly after it starts booting though, and follow along with setup progress by running `tail -f /boot/teslausb-headless-setup.log`
-* Plug the rpi into a Windows or Mac PC, to rule out any issues with the car.
+* Plug the rpi into a Windows, Mac or Linux PC and see if the 'CAM' drive shows up, to rule out any issues with the car.
 * Try different USB cables, to rule out any cabling issues.
 * Be sure to use the correct port on the rpi: the outermost port on the rpi is for power only, and is labeled as such. You need to use the one that is closest to the center of the circuit board.
 * If you started with plain Raspbian or other image instead of the [latest teslausb image](https://github.com/marcone/teslausb/releases), please redo setup from scratch by flashing the latest [teslausb image](https://github.com/marcone/teslausb/releases) and see if that solves your problem
