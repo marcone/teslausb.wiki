@@ -4,6 +4,7 @@ If installation went well your rpi should boot up and flash the onboard LED, wit
 
 If this does not happen, something probably went wrong during setup. Before reporting an [issue](https://github.com/marcone/teslausb/issues), please check if any of the following addresses your problem:
 * Wait longer. Headless setup can take a bit of time to complete, since setup needs to download and update a number of packages. Depending on your internet connection, this can take 10 minutes or more. You should be able to ssh into the rpi shortly after it starts booting though, and follow along with setup progress by running `tail -f /boot/teslausb-headless-setup.log`
+* If you can't ssh into the rpi, check that you specified the SSID of the 2.4 GHz network of your wireless access point, since the Raspberry Pi Zero W only supports 2.4 GHz wifi. Also note that the default host name is "teslausb.local", not "raspberrypi.local" like for a default Raspbian install.
 * Plug the rpi into a Windows, Mac or Linux PC and see if the 'CAM' drive shows up, to rule out any issues with the car.
 * Try different USB cables, to rule out any cabling issues.
 * Be sure to use the correct port on the rpi: the outermost port on the rpi is for power only, and is labeled as such. You need to use the one that is closest to the center of the circuit board.
