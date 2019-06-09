@@ -7,7 +7,9 @@ If this does not happen, something probably went wrong during setup. Before repo
 * If you can't ssh into the rpi, check that you specified the SSID of the 2.4 GHz network of your wireless access point, since the Raspberry Pi Zero W only supports 2.4 GHz wifi. Also note that the default host name is "teslausb.local", not "raspberrypi.local" like for a default Raspbian install.
 * Plug the rpi into a Windows, Mac or Linux PC and see if the 'CAM' drive shows up, to rule out any issues with the car.
 * Try different USB cables, to rule out any cabling issues.
-* Be sure to use the correct port on the rpi: the outermost port on the rpi is for power only, and is labeled as such. You need to use the one that is closest to the center of the circuit board.
+* Be sure to use the correct port on the rpi, the outermost port on the rpi is for power only:
+
+![pizerow](https://user-images.githubusercontent.com/48169102/59162752-5749b600-8aab-11e9-96e9-1b9f9e860bd0.png)
 * If you started with plain Raspbian or other image instead of the [latest teslausb image](https://github.com/marcone/teslausb/releases), please redo setup from scratch by flashing the latest [teslausb image](https://github.com/marcone/teslausb/releases) and see if that solves your problem
 * use headless setup instead of manual setup
 * ssh into the rpi and look at the file `/boot/teslausb-headless-setup.log`. If that file does not end with `All done.` then something went wrong during the headless setup. Try running `sudo /etc/rc.local`, which will rerun setup and potentially log more useful messages.
