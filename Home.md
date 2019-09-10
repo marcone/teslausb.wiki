@@ -12,4 +12,4 @@ The [troubleshooting page](https://github.com/marcone/teslausb/wiki/Troubleshoot
   /root/bin/setup-teslausb
   reboot
   ```
-- 
+- It is best to not use all available space for recordings and music, but to leave plenty of free space instead. Teslausb can make use of that free space to keep more than one hour of "recent" recordings. Specifying a 'camsize' of 16G is enough for an hour of recent recordings (the most the car will keep), plus another 2 hours of Sentry mode or manually saved recordings. If you are away from home/wifi for extended periods of time and accumulate lots of Sentry videos during that time, you could consider increasing the size somewhat.
