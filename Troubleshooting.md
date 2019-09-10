@@ -11,6 +11,7 @@ If this does not happen, something probably went wrong during setup. Before repo
 
 ![pizerow](https://user-images.githubusercontent.com/48169102/59162752-5749b600-8aab-11e9-96e9-1b9f9e860bd0.png)
 * if you are using a separate power source (battery, 12V adapter, OBD2 adapter), ensure that the cable connected to the Pi's USB port is a data-only cable, and does *not* provide power.
+* Some cars appear to briefly drop power to the USB ports while the Pi is booting, causing a reboot loop. Some people have reported success in getting around that by using a powered or even unpowered hub to connect the Pi to the car.
 * If you started with plain Raspbian or other image instead of the [latest teslausb image](https://github.com/marcone/teslausb/releases), please redo setup from scratch by flashing the latest [teslausb image](https://github.com/marcone/teslausb/releases) and see if that solves your problem
 * use headless setup instead of manual setup
 * ssh into the rpi and look at the file `/boot/teslausb-headless-setup.log`. If that file does not end with `All done.` then something went wrong during the headless setup. Try running `sudo /etc/rc.local`, which will rerun setup and potentially log more useful messages.
