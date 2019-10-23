@@ -7,9 +7,11 @@ If this does not happen, something probably went wrong during setup. Before repo
 * If you can't ssh into the rpi, check that you specified the SSID of the 2.4 GHz network of your wireless access point, since the Raspberry Pi Zero W only supports 2.4 GHz wifi. Also note that the default host name is "teslausb.local", not "raspberrypi.local" like for a default Raspbian install.
 * Plug the rpi into a Windows, Mac or Linux PC and see if the 'CAM' drive shows up, to rule out any issues with the car.
 * Try different USB cables, to rule out any cabling issues.
-* Be sure to use the correct port on the rpi, the outermost port on the rpi is for power only:
+* Be sure to use the correct port on the rpi. If you're using a Raspberry Pi 4, connect its USB-C port to the car. On the Raspberry Pi Zero, the outermost port is for power only:
+<p align="center">
+<img src="https://user-images.githubusercontent.com/48169102/59162752-5749b600-8aab-11e9-96e9-1b9f9e860bd0.png">
+</p>
 
-![pizerow](https://user-images.githubusercontent.com/48169102/59162752-5749b600-8aab-11e9-96e9-1b9f9e860bd0.png)
 * if you are using a separate power source (battery, 12V adapter, OBD2 adapter), ensure that the cable connected to the Pi's USB port is a data-only cable, and does *not* provide power.
 * Some cars appear to briefly drop power to the USB ports while the Pi is booting, causing a reboot loop. Some people have reported success in getting around that by using a powered or even unpowered hub to connect the Pi to the car.
 * If you started with plain Raspbian or other image instead of the [latest teslausb image](https://github.com/marcone/teslausb/releases), please redo setup from scratch by flashing the latest [teslausb image](https://github.com/marcone/teslausb/releases) and see if that solves your problem
