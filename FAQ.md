@@ -1,0 +1,26 @@
+### Q: How do I update to the latest version of teslausb?
+A: ssh into the Pi, then run these commands:
+```
+sudo -i
+/root/bin/setup-teslausb selfupdate
+/root/bin/setup-teslausb
+reboot
+```
+
+### Q: I ssh'd into the Pi, but am not seeing my network share!?
+A: This is normal, the network share is only mounted during archiving.
+
+### Q: Which image should I use, Stretch or Buster?
+A: For Raspberry Pi Zero W, either one works. For Raspberry Pi 4B, you need to use the Buster image.
+
+### Q: Those images are really old! Why haven't you updated them?
+A: The latest teslausb scripts are downloaded at install time, so there is no real need for updated images.
+
+### Q: I've driven around for hours but when I came home it didn't archive anything!?
+A: teslausb currently only backs up Sentry mode and manually saved clips, i.e. the "SentryClips" and "SavedClips" folders, not the "RecentClips" folder that contains the last hour of recordings.
+
+### Q: I keep getting a message saying that the USB drive is too slow!?
+A: this is a [known problem](https://github.com/marcone/teslausb/issues/239), for which there is currently no solution, and apparently happens even when using a real USB drive.
+
+### Q: I plugged the Pi into a Windows PC and copied a large file to it, and it told me it's only writing 2MB/sec!?
+A: Your Windows PC is probably using the "quick removal" policy for accessing removable storage. See [here]( https://support.microsoft.com/en-us/help/4495263/windows-10-1809-change-in-default-removal-policy-for-external-media) for how to change that to "better performance". Also note that the car doesn't run Windows, so whatever you're seeing in Windows is somewhat irrelevant.
