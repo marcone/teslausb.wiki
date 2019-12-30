@@ -16,7 +16,10 @@ A: For Raspberry Pi Zero W, either one works. For Raspberry Pi 4B, you need to u
 ### Q: Those images are really old! Why haven't you updated them?
 A: The latest teslausb scripts are downloaded at install time, so there is no real need for updated images.
 
-### Q: I've driven around for hours but when I came home it didn't archive anything!?
+### Q: I manually copied some files to the "cam" drive, but they're not being archived!?
+A: teslausb only backs up the files that the car wrote, not whatever other files you copied. Also, the archive operation is only performed once every time it connects to the archive server (e.g. when you come home after a drive), not continuously.
+
+### Q: I drove around for hours but when I came home it didn't archive anything!?
 A: teslausb currently only backs up Sentry mode and manually saved clips, i.e. the "SentryClips" and "SavedClips" folders, not the "RecentClips" folder that contains the last hour of recordings.
 
 ### Q: I keep getting a message saying that the USB drive is too slow!?
