@@ -2,6 +2,7 @@
 A: ssh into the Pi, then run these commands:
 ```
 sudo -i
+/root/bin/remountfs_rw
 /root/bin/setup-teslausb selfupdate
 /root/bin/setup-teslausb
 reboot
