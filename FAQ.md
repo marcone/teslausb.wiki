@@ -2,11 +2,9 @@
 A: ssh into the Pi, then run these commands:
 ```
 sudo -i
-/root/bin/remountfs_rw
-/root/bin/setup-teslausb selfupdate
-/root/bin/setup-teslausb
-reboot
+/root/bin/setup-teslausb upgrade
 ```
+(if the above prints: `unknown command: upgrade`, run `/root/bin/setup-teslausb selfupdate` first)
 
 ### Q: I ssh'd into the Pi, but am not seeing my network share!?
 A: This is normal, the network share is only mounted during archiving.
