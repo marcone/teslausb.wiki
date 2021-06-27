@@ -6,7 +6,7 @@ sudo -i
 ```
 (if the above prints: `unknown command: upgrade`, run `/root/bin/setup-teslausb selfupdate` first)
 
-### Q: Why did TeslaUSB stop deleting files after archiving?
+### Q: Why did teslausb stop deleting files after archiving?
 A: Recent recordings are not deleted immediately so that there's something to watch in the in-car viewer. They will be deleted eventually. 
 
 ### Q: I ssh'd into the Pi, but am not seeing my network share!?
@@ -22,7 +22,7 @@ A: The latest teslausb scripts are downloaded at install time, so there is no re
 A: teslausb only backs up the files that the car wrote, not whatever other files you copied. Also, the archive operation is only performed once every time it connects to the archive server (e.g. when you come home after a drive), not continuously.
 
 ### Q: I drove around for hours but when I came home it didn't archive anything!?
-A: teslausb currently only backs up Sentry mode and manually saved clips, i.e. the "SentryClips" and "SavedClips" folders, not the "RecentClips" folder that contains the last hour of recordings.
+A: By default, teslausb only backs up Sentry mode and manually saved clips, i.e. the "SentryClips" and "SavedClips" folders, not the "RecentClips" folder that contains the last hour of recordings. There's a configuration option to also archive RecentClips.
 
 ### Q: I keep getting a message saying that the USB drive is too slow!?
 A: this is a [known problem](https://github.com/marcone/teslausb/issues/239), for which there is currently no solution, and apparently happens even when using a real USB drive.
