@@ -6,6 +6,9 @@ sudo -i
 ```
 (if the above prints: `unknown command: upgrade`, run `/root/bin/setup-teslausb selfupdate` first)
 
+### Q: Why did TeslaUSB stop deleting files after archiving?
+A: Recent recordings are not deleted immediately so that there's something to watch in the in-car viewer. They will be deleted eventually. 
+
 ### Q: I ssh'd into the Pi, but am not seeing my network share!?
 A: This is normal, the network share is only mounted during archiving.
 
