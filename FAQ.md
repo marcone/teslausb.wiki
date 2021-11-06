@@ -12,10 +12,10 @@ A: Recent recordings are not deleted immediately so that there's something to wa
 ### Q: I ssh'd into the Pi, but am not seeing my network share!?
 A: This is normal, the network share is only mounted during archiving.
 
-### Q: Which image should I use, Stretch or Buster?
-A: For Raspberry Pi Zero W, either one works. For Raspberry Pi 4B, you need to use the Buster image.
+### Q: Which image should I use?
+A: For a new installation, always use the latest prebuilt image.
 
-### Q: Those images are really old! Why haven't you updated them?
+### Q: That image is really old! Why haven't you updated it?
 A: The latest teslausb scripts are downloaded at install time, so there is no real need for updated images.
 
 ### Q: I manually copied some files to the "cam" drive, but they're not being archived!?
