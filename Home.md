@@ -1,8 +1,8 @@
 ## Installing TeslaUSB
 
 TeslaSUB can be installed on a variety of devices.
-* [Hardware options](../Hardware)
-* [Installation process](../Installation)
+* [Hardware options](https://github.com/marcone/teslausb/wiki/Hardware)
+* [Installation process](https://github.com/marcone/teslausb/wiki/Installation)
 
 ## Troubleshooting
 
@@ -10,7 +10,7 @@ The [troubleshooting page](https://github.com/marcone/teslausb/wiki/Troubleshoot
 
 ## FAQ ##
 
-[Frequently asked questions about TeslaUSB](../FAQ)
+[Frequently asked questions about TeslaUSB](https://github.com/marcone/teslausb/wiki/FAQ)
 
 ## General Tips
 
