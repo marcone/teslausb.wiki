@@ -22,7 +22,7 @@ There are a large numbers of Raspberry Pi-like boards based on SOCs from RockChi
 
 ## Which one to choose? ##
 
-If you have a car without glovebox USB and don't want to use an SSD for storage, the Raspberry Pi Zero 2 W is an excellent choice if you can find one at an affordable price. It is well supported and boots fast. If you're going to hardwire the device so it is always running, the original Raspberry Pi Zero W remains a good choice.
+If you have a car without glovebox USB and don't want to use an SSD for storage, the Raspberry Pi Zero 2 W is an excellent choice if you can find one at an affordable price. It is well supported and boots fast. If you're going to [hardwire the device](https://github.com/marcone/teslausb/wiki/Power) so it is always running, the original Raspberry Pi Zero W remains a good choice.
 If you have a car with glovebox USB, the Rock Pi 4C+ might be the best choice due to its USB3 emulation, which avoids the warning that the car shows for USB2 devices connected to the glovebox USB port.
 This feature comparison matrix might help you decide:
 
