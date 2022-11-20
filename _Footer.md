@@ -1,2 +1,2 @@
-- - - -
-[TeslaUSB](https://github.com/marcone/teslausb) project documentation.
+***
+_<p align="right">[TeslaUSB](https://github.com/marcone/teslausb) project documentation.</p>_
