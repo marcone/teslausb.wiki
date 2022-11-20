@@ -1,2 +1,2 @@
 ***
-_<p align="right">[TeslaUSB](https://github.com/marcone/teslausb) project documentation. [^](#wiki-content)</p>_
+_<p align="right">[TeslaUSB](https://github.com/marcone/teslausb "Main project page") project documentation. [^](#wiki-content "go to top")</p>_
