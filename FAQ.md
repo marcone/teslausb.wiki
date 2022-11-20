@@ -13,7 +13,7 @@ A: If an update/upgrade fails due to lack of space, you may be able to free up e
 A: some (but not all) configuration settings can be changed by editing /root/teslausb_setup_variables.conf and re-running /root/bin/setup-teslausb.
 
 ### Q: Do you accept donations?
-A: Yes. [Github sponsoring](https://github.com/sponsors/marcone?frequency=one-time) is probably the easiest way. [PayPal](https://paypal.me/marconelissen) also works, but be aware of fees.
+A: Yes, gladly! Donations allow me to add support for new devices. To donate, [Github sponsoring](https://github.com/sponsors/marcone?frequency=one-time) is probably the easiest way. [PayPal](https://paypal.me/marconelissen) also works, but be aware of fees.
 
 ### Q: Do I need to manually clean up the recording drive?
 A: No. While recent recordings are not deleted immediately after archiving (so that there's always something to watch in the in-car viewer), TeslaUSB manages the space on the sd card or other storage so that it doesn't fill up.
