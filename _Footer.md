@@ -1,2 +1,2 @@
 ***
-_<p align="right">[TeslaUSB](https://github.com/marcone/teslausb) project documentation.</p>_
+_<p align="right">[TeslaUSB](https://github.com/marcone/teslausb) project documentation. [^](#_top)</p>_
