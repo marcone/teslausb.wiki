@@ -1,6 +1,6 @@
 # Hardware options #
 
-In theory any SBC that supports USB OTG and runs linux with at least kernel 4.19 should support TeslaUSB, but not all of them are suitable for use in the car due to size or power requirements, and only a few have been tested.
+In theory any SBC that supports USB OTG and runs linux with at least kernel 4.19 should support TeslaUSB, but not all of them are suitable for use in the car due to size, software support or power requirements, and only a few have been tested.
 
 ## Raspberry Pi ##
 
@@ -15,7 +15,7 @@ Other Raspberry Pi models like the Raspberry Pi 1, 2 and 3 do not support runnin
 
 ## Raspberry alternatives ##
 
-There are a large numbers of Raspberry Pi-like boards based on SOCs from RockChip, Allwinner, AmLogic and others, and they appear to have greater availability than Raspberry Pi at the moment (2022). Software support is generally not as good as Raspberry Pi. The following have been somewhat tested:
+There are a large numbers of Raspberry Pi-like boards based on SOCs from RockChip, Allwinner, AmLogic and others, and they appear to have greater availability than Raspberry Pi at the moment (2022). Software support is generally quite poor. The manufacturer will usually provide images that use an older kernel that lacks features or bug fixes, while popular distributions like Armbian or Manjaro might use the latest kernel, but have missing or misconfigured drivers that make TeslaUSB unable to function. Nonetheless, the following have been somewhat tested:
 
 - **Radxa Zero** - same form factor as Raspberry Pi Zero W, but uses USB-C ports and can support external USB drives.
 - **Rock Pi 4C+** - same form factor as Raspberry Pi 4B, but supports USB3 OTG which makes for a much faster emulated drive. Supports using external drives for recording storage, but not for booting.
@@ -23,7 +23,7 @@ There are a large numbers of Raspberry Pi-like boards based on SOCs from RockChi
 ## Which one to choose? ##
 
 If you have a car without glovebox USB and don't want to use an SSD for storage, the Raspberry Pi Zero 2 W is an excellent choice if you can find one at an affordable price. It is well supported and boots fast. If you're going to [hardwire the device](https://github.com/marcone/teslausb/wiki/Power) so it is always running, the original Raspberry Pi Zero W remains a good choice.
-If you have a car with glovebox USB, the Rock Pi 4C+ might be the best choice due to its USB3 emulation, which avoids the warning that the car shows for USB2 devices connected to the glovebox USB port.
+If you have a car with glovebox USB, the Rock Pi 4C+ might in theory be the best choice due to its USB3 emulation, which avoids the warning that the car shows for USB2 devices connected to the glovebox USB port, assuming you can find a properly working linux distribution for it.
 This feature comparison matrix might help you decide:
 
 | Name                  | External storage   | Boot from external storage | USB3 OTG           | Wifi GHz  |
@@ -42,4 +42,4 @@ If you're considering a board not listed here, consider a few things before buyi
 - the board should support wifi and USB OTG. Some boards have multiple SKUs, so make sure the variant you're buying supports all the required and desired hardware features.
 - power requirements. Some boards require more than 5V input power, which may be hard to come by in e.g. the glovebox.
 - power use. Some boards use a lot of power, which produces heat, which may be problematic in an enclosed space in a hot car.
-- software support. Some board manufacturers only provide relatively old linux kernels for their boards. TeslaUSB needs at least kernel 4.19, and ideally a 5.x kernel or newer. Preferably, your chosen board would be well supported by one or more of the larger linux distributions. Armbian is a good choice.
+- software support. Some board manufacturers only provide relatively old linux kernels for their boards. TeslaUSB needs at least kernel 4.19, and ideally a 5.19 kernel or newer. Preferably, your chosen board would be well supported by one or more of the larger linux distributions.
