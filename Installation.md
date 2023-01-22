@@ -9,7 +9,8 @@ If you're not using a Raspberry Pi, or want to use one of the official Raspberry
   - If using another device, using [Armbian](https://www.armbian.com/download/) is recommended.
   - whichever device and flavor of linux you choose, it is recommended to use a non-desktop version of the OS to avoid the additional boot time and storage that a full desktop install requires. Look for "lite", "CLI", "server", "minimal" or similar names.
 - boot the device and log in to it.
-  If you did not already configure network settings on the device, you should do so now, since TeslaUSB setup needs access to the internet to install.
+  If you did not already configure network settings on the device, you should do so now, since TeslaUSB setup needs access to the internet to install. On Armbian, use the `nmtui` command to easily connect to wifi (choose 'Activate a connection', then select your wifi network).  
+**Even if you'll be using ethernet during install, you should configure wifi before proceeding with installing TeslaUSB.**
 
 Once you're logged in to the device and the device has network access, run the following commands:
 ```
