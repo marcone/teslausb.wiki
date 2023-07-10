@@ -30,7 +30,7 @@ This feature comparison matrix might help you decide:
 | :-------------------- | :---:              | :--------:                 | :---:              | :---:     |
 | Raspbery Pi Zero W    | :x:                | :x:                        | :x:                | 2.4       |
 | Raspbery Pi Zero 2 W  | :x:                | :x:                        | :x:                | 2.4       |
-| Raspbery Pi Zero 4B   | :heavy_check_mark: | :heavy_check_mark:         | :x:                | 2.4 / 5.8 |
+| Raspbery Pi 4B        | :heavy_check_mark: | :heavy_check_mark:         | :x:                | 2.4 / 5.8 |
 | Radxa Zero            | :heavy_check_mark: | :x:                        | :x:                | 2.4 / 5.8 <sup>1</sup> |
 | Rock Pi 4C+           | :heavy_check_mark: | :x:                        | :heavy_check_mark: | 2.4 / 5.8 |
 
