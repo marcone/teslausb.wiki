@@ -19,6 +19,8 @@ apt update
 apt install curl
 curl https://raw.githubusercontent.com/marcone/teslausb/main-dev/setup/generic/install.sh | bash
 ```
+> **NOTE** Type the above lines exactly as you see them there. Do not add `run` or other prefixes to them. Press the "enter" key after each line
+
 This will run the "pre setup" script that gets things ready for the main setup process. The device may reboot multiple times. If the device and linux distribution you use support configurable LEDs, the pre setup script will attempt to flash all the LEDs that the device has when it is ready for the next step. At this point, log in to the device again.
 
-If pre-setup was succesful, it will have downloaded the default TeslaUSB config file to /boot/teslausb_setup_variables.conf. Open this file with your favorite editor, for example `nano /boot/teslausb_setup_variables.conf` and fill in the required settings. Save the file, then run `/etc/rc.local`. The device may again reboot multiple times during setup. If the device reboots, you can log in again and follow setup progress by running `tail -f /boot/teslausb-headless-setup.log`
+If pre-setup was succesful, it will have downloaded the default TeslaUSB config file to /boot/teslausb_setup_variables.conf. Open this file with your favorite editor, for example by typing `nano /boot/teslausb_setup_variables.conf` followed by the enter key and fill in the required settings. Save the file, then type `/etc/rc.local` followed by the enter key. The device may again reboot multiple times during setup. If the device reboots, you can log in again and follow setup progress by typing `tail -f /boot/teslausb-headless-setup.log` followed by the enter key.
