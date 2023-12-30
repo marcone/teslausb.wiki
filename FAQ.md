@@ -10,7 +10,7 @@ sudo -i
 A: If an update/upgrade fails due to lack of space, you may be able to free up enough space by running `sudo apt clean`.
 
 ### Q: How do I change the TeslaUSB configuration?
-A: some (but not all) configuration settings can be changed by editing /root/teslausb_setup_variables.conf and re-running /root/bin/setup-teslausb. To make the root partition writeable so you can make changes, run `/root/bin/remountfs_rw` first.
+A: some (but not all) configuration settings can be changed by editing /root/teslausb_setup_variables.conf and re-running /root/bin/setup-teslausb. To make the root partition writeable so you can make changes, run `/root/bin/remountfs_rw` first. To edit the configuration file, use `nano /root/teslausb_setup_variables.conf`
 
 ### Q: Do you accept donations?
 A: Yes, gladly! Donations allow me to add support for new devices. To donate, [Github sponsoring](https://github.com/sponsors/marcone?frequency=one-time) is probably the easiest way. [PayPal](https://paypal.me/marconelissen) also works, but be aware of fees.
