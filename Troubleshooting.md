@@ -5,6 +5,7 @@ If installation went well your device should boot up and flash the onboard LED, 
 If this does not happen, something might have gone wrong during setup. Before reporting an [issue](https://github.com/marcone/teslausb/issues), please check if any of the following addresses your problem:
 
 * Try different USB cables. Using bad or charge-only cables is by far the most common cause of teslausb not working.
+* Ensure that no other USB drives are plugged in to the car. TeslaUSB replaces the existing USB drive that may have been included with the car.
 * Be sure to use the correct port on the device. If you're using a Raspberry Pi 4, connect its USB-C port to the car. On the Raspberry Pi Zero W and Zero 2 W, the outermost port is for power only:  
 ![picture alt](https://user-images.githubusercontent.com/48169102/59162752-5749b600-8aab-11e9-96e9-1b9f9e860bd0.png "Raspberry Pi Zero W")  
 For a Radxa Zero, the outermost port should be connected to the car.  
