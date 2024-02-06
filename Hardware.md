@@ -19,6 +19,7 @@ There are a large numbers of Raspberry Pi-like boards based on SOCs from RockChi
 
 - **Radxa Zero** - same form factor as Raspberry Pi Zero W, but uses USB-C ports and can support external USB drives.
 - **Rock Pi 4C+** - same form factor as Raspberry Pi 4B, but supports USB3 OTG which makes for a much faster emulated drive. Supports using external drives for recording storage, but not for booting.
+- **Orange Pi Zero 3** - slightly larger than Raspberry Pi Zero W but smaller Raspberry Pi 4B. Affordably priced.
 
 ## Which one to choose? ##
 
@@ -26,15 +27,17 @@ If you have a car without glovebox USB and don't want to use an SSD for storage,
 If you have a car with glovebox USB, the Rock Pi 4C+ might in theory be the best choice due to its USB3 emulation, which avoids the warning that the car shows for USB2 devices connected to the glovebox USB port, assuming you can find a properly working linux distribution for it.
 This feature comparison matrix might help you decide:
 
-| Name                  | External storage   | Boot from external storage | USB3 OTG           | Wifi GHz  |
-| :-------------------- | :---:              | :--------:                 | :---:              | :---:     |
-| Raspbery Pi Zero W    | :x:                | :x:                        | :x:                | 2.4       |
-| Raspbery Pi Zero 2 W  | :x:                | :x:                        | :x:                | 2.4       |
-| Raspbery Pi 4B        | :heavy_check_mark: | :heavy_check_mark:         | :x:                | 2.4 / 5.8 |
-| Radxa Zero            | :heavy_check_mark: | :x:                        | :x:                | 2.4 / 5.8 <sup>1</sup> |
-| Rock Pi 4C+           | :heavy_check_mark: | :x:                        | :heavy_check_mark: | 2.4 / 5.8 |
+| Name                  | External storage   | Boot from external storage | USB3 OTG           | Wifi GHz  |  |
+| :-------------------- | :---:              | :--------:                 | :---:              | :---:     | :---: |
+| Raspbery Pi Zero W    | :x:                | :x:                        | :x:                | 2.4       | |
+| Raspbery Pi Zero 2 W  | :x:                | :x:                        | :x:                | 2.4       | |
+| Raspbery Pi 4B        | :heavy_check_mark: | :heavy_check_mark:         | :x:                | 2.4 / 5.8 | |
+| Radxa Zero            | :heavy_check_mark: | :x:                        | :x:                | 2.4 / 5.8 <sup>1</sup> | |
+| Rock Pi 4C+           | :heavy_check_mark: | :x:                        | :heavy_check_mark: | 2.4 / 5.8 | [Setup](https://github.com/marcone/teslausb/wiki/Rock-Pi-4C--Installation) |
+| Orange Pi Zero 3      | :heavy_check_mark: <sup>2</sup> | :x:           | :x:                | 2.4 / 5.8 | [Setup](https://github.com/marcone/teslausb/wiki/Orange-Pi-Zero-3-Installation) |
 
-<sup>1</sup> only some SKUs support 5.8 GHz wifi. Check the Radxa product wiki.
+<sup>1</sup> only some SKUs support 5.8 GHz wifi. Check the Radxa product wiki.<br>
+<sup>2</sup> the host mode USB port is USB2
 
 ## Others ##
 
