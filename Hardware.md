@@ -15,11 +15,11 @@ Other Raspberry Pi models like the Raspberry Pi 1, 2 and 3 do not support runnin
 
 ## Raspberry alternatives ##
 
-There are a large numbers of Raspberry Pi-like boards based on SOCs from RockChip, Allwinner, AmLogic and others, and they appear to have greater availability than Raspberry Pi at the moment (2022). Software support is generally quite poor. The manufacturer will usually provide images that use an older kernel that lacks features or bug fixes, while popular distributions like Armbian or Manjaro might use the latest kernel, but have missing or misconfigured drivers that make TeslaUSB unable to function. Nonetheless, the following have been somewhat tested:
+Raspberry Pi availability was quite poor in 2022/2023, but seems to be steadily improving in 2024. Nonetheless, there are a large numbers of Raspberry Pi-like boards based on SOCs from RockChip, Allwinner, AmLogic and others that may still have better availability than Raspberry Pi, or offer more value for money. Software support is generally quite poor. The manufacturer will usually provide images that use an older kernel that lacks features or bug fixes, while popular distributions like Armbian or Manjaro might use the latest kernel, but have missing or misconfigured drivers that make TeslaUSB unable to function. Nonetheless, the following have been somewhat tested:
 
 - **Radxa Zero** - same form factor as Raspberry Pi Zero W, but uses USB-C ports and can support external USB drives.
 - **Rock Pi 4C+** - same form factor as Raspberry Pi 4B, but supports USB3 OTG which makes for a much faster emulated drive. Supports using external drives for recording storage, but not for booting.
-- **Orange Pi Zero 3** - slightly larger than Raspberry Pi Zero W but smaller Raspberry Pi 4B. Affordably priced.
+- **Orange Pi Zero 3** - slightly larger than Raspberry Pi Zero W but smaller than Raspberry Pi 4B. Affordably priced.
 
 ## Which one to choose? ##
 
