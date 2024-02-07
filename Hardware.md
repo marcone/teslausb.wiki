@@ -19,7 +19,7 @@ Raspberry Pi availability was quite poor in 2022/2023, but seems to be steadily 
 
 - **Radxa Zero** - same form factor as Raspberry Pi Zero W, but uses USB-C ports and can support external USB drives.
 - **Rock Pi 4C+** - same form factor as Raspberry Pi 4B, but supports USB3 OTG which makes for a much faster emulated drive. Supports using external drives for recording storage, but not for booting.
-- **Orange Pi Zero 3** - slightly larger than Raspberry Pi Zero W but smaller than Raspberry Pi 4B. Affordably priced.
+- **Orange Pi Zero 3** - slightly larger than Raspberry Pi Zero W but smaller than Raspberry Pi 4B. Relatively fast wifi but poor USB transfer speed which may be an issue for newer cars that use higher-resolution cameras.
 
 ## Which one to choose? ##
 
