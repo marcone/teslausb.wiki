@@ -21,7 +21,7 @@ A: No. While recent recordings are not deleted immediately after archiving (so t
 ### Q: I ssh'd into the Pi, but am not seeing my network share!?
 A: This is normal, the network share is only mounted during archiving.
 
-### Q: What are those files that look like "20344A~5.MP4" ?
+### Q: What are those files with names like "20344A~5.MP4" ?
 A: TeslaUSB regularly runs a file system check on the drive image, and these are files that were previously deleted but have been recovered by the file system checker.
 
 ### Q: Which image should I use?
