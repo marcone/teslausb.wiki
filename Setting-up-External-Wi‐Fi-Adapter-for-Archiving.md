@@ -39,7 +39,7 @@ static ip_address=192.168.66.1/24
 nohook wpa_supplicant
 ``` 
 
-There have been a report of the following alternative way of configuring `wlan0` that works (the steps below replace the corresponding steps above):
+There has been a report of the following alternative way of configuring `wlan0` that works (the steps below replace the corresponding steps above):
 5. edit `/etc/network/interfaces` and replace `ap0` with `wlan0` so that it looks like this:
 ```
 source-directory /etc/network/interfaces.d
