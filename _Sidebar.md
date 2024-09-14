@@ -4,6 +4,7 @@ TeslaUSB Wiki
   * [Installing](https://github.com/marcone/teslausb/wiki#installing-teslausb)
     * [Headless setup](https://github.com/marcone/teslausb/blob/main-dev/doc/OneStepSetup.md)
     * [Manual setup](https://github.com/marcone/teslausb/wiki/Installation)
+    * [Setting up External Wi‐Fi Adapter for Archiving](https://github.com/marcone/teslausb/wiki/Setting-up-External-Wi%E2%80%90Fi-Adapter-for-Archiving)
   * [Troubleshooting](https://github.com/marcone/teslausb/wiki/Troubleshooting)
   * [Frequently asked questions](https://github.com/marcone/teslausb/wiki/FAQ)
 * [Hardware options](https://github.com/marcone/teslausb/wiki/Hardware)
