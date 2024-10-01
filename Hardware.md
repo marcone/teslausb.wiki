@@ -33,7 +33,7 @@ This feature comparison matrix might help you decide:
 | Raspbery Pi Zero 2 W  | :x:                | :x:                        | :x:                | 2.4       | |
 | Raspbery Pi 4B        | :heavy_check_mark: | :heavy_check_mark:         | :x:                | 2.4 / 5.8 | |
 | Radxa Zero            | :heavy_check_mark: | :x:                        | :x:                | 2.4 / 5.8 <sup>1</sup> | |
-| Rock Pi 4C+           | :heavy_check_mark: | :x:                        | :heavy_check_mark: | 2.4 / 5.8 | [Setup](https://github.com/marcone/teslausb/wiki/Rock-Pi-4C--Installation) |
+| Rock Pi 4C+           | :heavy_check_mark: | :x:                        | :heavy_check_mark: | 2.4 / 5.8 | [Setup](https://github.com/marcone/teslausb/wiki/Rock-Pi-4C-plus-Installation) |
 | Orange Pi Zero 3      | :heavy_check_mark: <sup>2</sup> | :x:           | :x:                | 2.4 / 5.8 | [Setup](https://github.com/marcone/teslausb/wiki/Orange-Pi-Zero-3-Installation) |
 
 <sup>1</sup> only some SKUs support 5.8 GHz wifi. Check the Radxa product wiki.<br>
