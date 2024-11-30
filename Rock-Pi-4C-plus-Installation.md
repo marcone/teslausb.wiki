@@ -27,10 +27,10 @@ If you choose to use a different image, be sure to use an image that supports th
 - once logged in to the Rock Pi 4C+ again, run `curl https://raw.githubusercontent.com/marcone/teslausb/main-dev/setup/generic/install.sh | bash`
 - after a few minutes, both the green and blue LEDs on the Rock Pi 4C+ should start flashing rapidly
 - log in to the Rock Pi 4C+ again as root
-- edit the TeslaUSB config file: `nano /boot/teslausb_setup_variables.conf`<br>
+- edit the TeslaUSB config file: `nano /teslausb/teslausb_setup_variables.conf`<br>
   You can use any editor you like, but may have to install it first.<br>
   You do not have to fill out the SSID and WIFIPASS values, since you already configured wifi earlier.
 - when you've filled out all the required entries in the config file, save and exit, and run `/etc/rc.local`
 Setup should now begin, logging progress to the console.
-If the device reboots during setup, you can log in again and run `tail -f /boot/teslausb-headless-setup.log` to follow setup progress.
+If the device reboots during setup, you can log in again and run `tail -f /teslausb/teslausb-headless-setup.log` to follow setup progress.
 Once setup is complete, it should print "All done" and reboot one final time.

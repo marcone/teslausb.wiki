@@ -41,12 +41,12 @@ Latest tested: Armbian_24.2.0-trunk.519_Orangepizero3_trixie_current_6.6.15_mini
 <li> If you have a display connected, you will see messages related to file system resizing.
 <li> after a few minutes, both the red and the green LEDs on the Orange Pi Zero 3 should start flashing rapidly
 <li> log in to the Orange Pi Zero 3 again and run <code>sudo -i</code> to become root
-<li> edit the TeslaUSB config file: <code>nano /boot/teslausb_setup_variables.conf</code><br>
+<li> edit the TeslaUSB config file: <code>nano /teslausb/teslausb_setup_variables.conf</code><br>
   You can use any editor you like, but may have to install it first.<br>
   You do not have to fill out the SSID and WIFIPASS values, since you already configured wifi earlier.
 <li> when you've filled out all the required entries in the config file, save and exit, and run <code>/etc/rc.local</code>
 Setup should now begin, logging progress to the console.
-If the device reboots during setup, you can log in again and run <code>tail -f /boot/teslausb-headless-setup.log</code> to follow setup progress.
+If the device reboots during setup, you can log in again and run <code>tail -f /teslausb/teslausb-headless-setup.log</code> to follow setup progress.
 Once setup is complete, it should print "All done" and reboot one final time.
 </ul>
 </details>
@@ -72,12 +72,12 @@ Once setup is complete, it should print "All done" and reboot one final time.
 <li> once logged in to the Orange Pi Zero 3 again, run <code>curl https://raw.githubusercontent.com/marcone/teslausb/main-dev/setup/generic/install.sh | bash</code>
 <li> after a few minutes, both the red and green LEDs on the Orange Pi Zero 3 should start flashing rapidly
 <li> log in to the Orange Pi Zero 3 again as root
-<li> edit the TeslaUSB config file: <code>nano /boot/teslausb_setup_variables.conf</code><br>
+<li> edit the TeslaUSB config file: <code>nano /teslausb/teslausb_setup_variables.conf</code><br>
   You can use any editor you like, but may have to install it first.<br>
   You do not have to fill out the SSID and WIFIPASS values, since you already configured wifi earlier.
 <li> when you've filled out all the required entries in the config file, save and exit, and run <code>/etc/rc.local</code>
 Setup should now begin, logging progress to the console.
-If the device reboots during setup, you can log in again and run <code>tail -f /boot/teslausb-headless-setup.log</code> to follow setup progress.
+If the device reboots during setup, you can log in again and run <code>tail -f /teslausb/teslausb-headless-setup.log</code> to follow setup progress.
 Once setup is complete, it should print "All done" and reboot one final time.
 </ul>
 </details>
