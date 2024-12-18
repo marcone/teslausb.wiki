@@ -19,7 +19,10 @@ apt update
 apt install curl
 curl https://raw.githubusercontent.com/marcone/teslausb/main-dev/setup/generic/install.sh | bash
 ```
-> **NOTE** Type the above lines exactly as you see them there. Do not add `run` or other prefixes to them. Press the "enter" key after each line
+> [!NOTE]  
+> Type the above lines exactly as you see them there. Do not add `run` or other prefixes to them. Press the "enter" key after each line.<br>
+> If you are going to configure TeslaUSB with a separate data drive, replace that last line with the following to skip shrinking the root partition of the SD card:<br>
+> `curl https://raw.githubusercontent.com/marcone/teslausb/main-dev/setup/generic/install.sh | bash -s norootshrink`
 
 This will run the "pre setup" script that gets things ready for the main setup process. The device may reboot multiple times. If the device and linux distribution you use support configurable LEDs, the pre setup script will attempt to flash all the LEDs that the device has (including LEDs on an attached keyboard) when it is ready for the next step. If the LEDs are continuously flashing rapidly, log in to the device again and continue with the next paragraph. If the LEDs are flashing intermittently, something went wrong and you should check the setup log for any errors.
 
