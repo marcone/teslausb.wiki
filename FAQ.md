@@ -13,8 +13,12 @@ A: If an update/upgrade fails due to lack of space, you may be able to free up e
 A: some (but not all) configuration settings can be changed by editing /root/teslausb_setup_variables.conf and re-running /root/bin/setup-teslausb. To make the root partition writeable so you can make changes, run `/root/bin/remountfs_rw` first. To edit the configuration file, use `nano /root/teslausb_setup_variables.conf`
 
 ### Q: How do I take advantage of a new TeslaUSB configuration file with new features? 
-A: The latest version of the TeslaUSB configuration file (teslausb_setup_variables.conf) can be found here: https://bit.ly/teslausbconfig. In some cases, it might be easiest to add the desired lines to your existing file. In other cases, it might be easiest to replace the entire existing file with a new one. To edit the existing configuration file, use the instructions above "How do I change the TeslaUSB configuration?" section. To replace the entire file, delete the original teslausb_setup_variables.conf in /root and replace with the updated version of teslausb_setup_variables.conf. You can use an SSH file transfer tool to place the new teslausb_setup_variables.conf in /root. Note - If you receive errors about 'commands not found' in the /root/teslausb_setup_variables.conf file, it could be a formatting issue with the file. In this case, delete the teslausb_setup_variables.conf from /root and instead place the file in /boot. The file will be copied to /root upon TeslaUSB startup, likely resolving your issue. 
- 
+A: The latest version of the TeslaUSB configuration file (teslausb_setup_variables.conf) can be found [here](https://bit.ly/teslausbconfig). You can either add newly defined config variables to your existing config file, or copy the latest sample config file and fill it out from scratch. If you start with a new sample config file, it is important to put it in /teslausb, not in /root. You can do this like so:
+```
+/root/bin/remountfs_rw
+curl -o /teslausb/teslausb_setup_variables.conf https://raw.githubusercontent.com/marcone/teslausb/main-dev/pi-gen-sources/00-teslausb-tweaks/files/teslausb_setup_variables.conf.sample
+```
+
 ### Q: Do you accept donations?
 A: Yes, gladly! Donations allow me to add support for new devices. To donate, [Github sponsoring](https://github.com/sponsors/marcone?frequency=one-time) is probably the easiest way. [PayPal](https://paypal.me/marconelissen) also works, but be aware of fees.
 
