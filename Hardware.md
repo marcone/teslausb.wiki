@@ -39,6 +39,20 @@ This feature comparison matrix might help you decide:
 <sup>1</sup> only some SKUs support 5.8 GHz wifi. Check the Radxa product wiki.<br>
 <sup>2</sup> the host mode USB port is USB2
 
+## Bluetooth Low Energy (BLE) ##
+
+TeslaUSB can optionally leverage the SBC's built-in Bluetooth Low Energy (BLE) hardware to directly control the car. The latest implementation uses BLE to keep the car awake, so a long archiving session can finish without being abruptly shutdown.
+
+Below is the list of currently verified working SBCs with dependency notes. If other models have been confirmed to work, please update this list as needed.
+
+* Raspberry Pi Zero W - requires Debian 12 'Bookworm'
+* Raspberry Pi Zero 2W - requires Debian 12 'Bookworm'
+* Raspberry Pi 4B - works with Debian 10 'Buster' or higher
+* Raspberry Pi 5 - works with Debian 10 'Buster' or higher
+* Rock Pi 4C+
+
+Note: Tesla has a limit of 4 BLE devices paired for passive functions. Please manage your BLE devices (phone key, wearable key, key fob, etc.) accordingly. This is independent of how many standard Bluetooth device(s) you have paired for audio streaming, etc.
+
 ## Others ##
 
 If you're considering a board not listed here, consider a few things before buying:
