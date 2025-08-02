@@ -48,7 +48,7 @@ Below is the list of currently verified working SBCs with dependency notes. If o
 * Raspberry Pi Zero W - requires Debian 12 'Bookworm'
 * Raspberry Pi Zero 2W - requires Debian 12 'Bookworm'
 * Raspberry Pi 4B - works with Debian 10 'Buster' or higher
-* Raspberry Pi 5 - works with Debian 10 'Buster' or higher
+* Raspberry Pi 5 - works with Debian 12 'Bookworm' or higher
 * Rock Pi 4C+
 
 Note: Tesla has a limit of 4 BLE devices paired for passive functions. Please manage your BLE devices (phone key, wearable key, key fob, etc.) accordingly. This is independent of how many standard Bluetooth device(s) you have paired for audio streaming, etc.
