@@ -23,7 +23,7 @@ curl -o /teslausb/teslausb_setup_variables.conf https://raw.githubusercontent.co
 A: Yes, gladly! Donations allow me to add support for new devices. To donate, [Github sponsoring](https://github.com/sponsors/marcone?frequency=one-time) is probably the easiest way. [PayPal](https://paypal.me/marconelissen) also works, but be aware of fees.
 
 ### Q: Do I need to manually clean up the recording drive?
-A: No. While recent recordings are not deleted immediately after archiving (so that there's always something to watch in the in-car viewer), TeslaUSB manages the space on the sd card or other storage so that it doesn't fill up.
+A: No. While recent recordings are not deleted immediately after archiving (so that there's always something to watch in the in-car viewer), TeslaUSB manages the space on the sd card or other storage so that it doesn't fill up. It deletes the oldest videos until 20GB of free space remains for the Tesla to use.
 
 ### Q: I ssh'd into the Pi, but am not seeing my network share!?
 A: This is normal, the network share is only mounted during archiving.
