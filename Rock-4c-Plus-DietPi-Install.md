@@ -51,7 +51,8 @@ Password: dietpi
 
 ---
 
-### 3. Enable Bluetooth using dietpi-config
+### 3. Enable Bluetooth  using dietpi-config
+This step is optional if you intend to keep the car awake using BLE
 
 Navigate to: Networking Options → Bluetooth → Enable
 
