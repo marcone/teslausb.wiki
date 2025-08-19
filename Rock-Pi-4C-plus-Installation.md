@@ -8,7 +8,7 @@
 - optional: a USB-to-TTL-serial adapter to access the Rock Pi 4C+ serial console
 
 ## Software requirements ##
-Latest tested image: [Armbian_23.11.1_Rockpi-4cplus_bookworm_current_6.1.63.img.xz](https://imola.armbian.com/archive/rockpi-4cplus/archive/Armbian_23.11.1_Rockpi-4cplus_bookworm_current_6.1.63.img.xz)
+Latest tested image: [Armbian_23.11.1_Rockpi-4cplus_bookworm_current_6.1.63.img.xz](https://armbian.lv.auroradev.org/archive/rockpi-4cplus/archive/Armbian_23.11.1_Rockpi-4cplus_bookworm_current_6.1.63.img.xz)
 
 If you choose to use a different image, be sure to use an image that supports the Rock Pi 4C+. The images linked directly on the [Armbian Rock Pi 4 page](https://www.armbian.com/rockpi4/) do not support the "+" variant, you must follow the link at the bottom of the page to the 4C+ specific images. Note that the community images do not currently have working USB OTG.
 
