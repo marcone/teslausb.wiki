@@ -66,6 +66,8 @@ wget https://github.com/user-attachments/files/18145944/rk3399-dwc3-0-peripheral
 unzip rk3399-dwc3-0-peripheral.zip
 ```
 
+NOTE: Rock 4C+ ONLY Does OTG on the Upper USB3 (Blue) Port, the lower one will be for Storage and still in Host Mode
+
 ### 5. Edit /boot/dietpiEnv.txt
 
 `nano /boot/dietpiEnv.txt`
