@@ -72,10 +72,12 @@ unzip rk3399-dwc3-0-peripheral.zip
 
 Add or update these lines:
 
+```
 overlay_prefix=rockchip
 overlays=dwc3
 user_overlays=rk3399-dwc3-0-peripheral
 param_dwcore.dr_mode=peripheral
+```
 
 ### 6. Install teslausb
 
