@@ -46,8 +46,9 @@ Username: root
 Password: dietpi
 
 - Follow DietPi's first boot setup
-- once you're past the initial DietPi setup and have a root shell prompt, run `nmtui` to configure wifi
-- once wifi is configured, verify that you can ssh into the Rock Pi 4C+ via ssh, as root, using the password you chose earlier
+- once you're past the initial DietPi setup and have a root shell prompt, configure Wifi
+Note: in my experience NetworkManager is a lot faster while booting up than default ifup.d, you may want to `apt install Network-Manager`)
+- once wifi is configured, verify that you can ssh into the Rock 4C+ via ssh, as root, using the password you chose earlier
 
 ---
 
