@@ -32,9 +32,6 @@
 
 - Insert SD card into Rock Pi 4C+
 
-  - if you have a USB to TTL serial adapter ([this one](https://www.amazon.com/gp/product/B014GZTCC6) works), you can connect to the Rock Pi 4C+'s serial console using e.g. PuTTY
-  - if you have neither ethernet nor serial available, you must connect a keyboard and display to the Rock Pi 4C+ and log in via the console. You will need a micro-hdmi cable to connect a display to the Rock Pi 4C+
-
 ---
 
 ### 2. First Boot
@@ -44,6 +41,9 @@
 
 Username: root
 Password: dietpi
+
+  - if you have a USB to TTL serial adapter ([this one](https://www.amazon.com/gp/product/B014GZTCC6) works), you can connect to the Rock Pi 4C+'s serial console using e.g. PuTTY
+  - if you have neither ethernet nor serial available, you must connect a keyboard and display to the Rock Pi 4C+ and log in via the console. You will need a micro-hdmi cable to connect a display to the Rock Pi 4C+
 
 - Follow DietPi's first boot setup
 - once you're past the initial DietPi setup and have a root shell prompt, configure Wifi
@@ -90,8 +90,8 @@ param_dwcore.dr_mode=peripheral
   You can use any editor you like, but may have to install it first.<br>
   You do not have to fill out the SSID and WIFIPASS values, since you already configured wifi earlier.
 - when you've filled out all the required entries in the config file, save and exit, and run `/etc/rc.local`
-- after a few minutes, both the green and blue LEDs on the Rock 4C+ should start flashing rapidly
-- log in to the Rock 4C+ again as root
+- the machine will reboot
+- check http://teslausb.local if it succeeds
 
-If the device reboots during setup, you can log in again and run `tail -f /teslausb/teslausb-headless-setup.log` to follow setup progress.
+If the device reboots after setup, you can log in again and run `tail -f /teslausb/teslausb-headless-setup.log` to follow setup progress.
 Once setup is complete, it should print "All done" and reboot one final time.
