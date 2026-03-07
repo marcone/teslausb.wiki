@@ -12,7 +12,7 @@ Latest tested image: [Armbian_23.11.1_Rockpi-4cplus_bookworm_current_6.1.63.img.
 
 If you choose to use a different image, be sure to use an image that supports the Rock Pi 4C+. The images linked directly on the [Armbian Rock Pi 4 page](https://www.armbian.com/rockpi4/) do not support the "+" variant, you must follow the link at the bottom of the page to the 4C+ specific images. Note that the community images do not currently have working USB OTG.
 
-Latest tested community images: [Armbian_community_25.11.0-trunk.302_Rockpi-4cplus_trixie_current_6.12.51_minimal.img.xz](https://github.com/armbian/community/releases/download/25.11.0-trunk.302/Armbian_community_25.11.0-trunk.302_Rockpi-4cplus_trixie_current_6.12.51_minimal.img.xz)
+[Latest](https://github.com/armbian/community/releases) tested community images: [Armbian_community_25.11.0-trunk.302_Rockpi-4cplus_trixie_current_6.12.51_minimal.img.xz](https://github.com/armbian/community/releases/download/25.11.0-trunk.302/Armbian_community_25.11.0-trunk.302_Rockpi-4cplus_trixie_current_6.12.51_minimal.img.xz)
 
 ## Steps to install (Armbian_23.11.1_Rockpi-4cplus_bookworm_current_6.1.63.img.xz):
 - download the Armbian image linked above
